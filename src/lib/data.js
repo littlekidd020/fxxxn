@@ -394,7 +394,7 @@ export const girls = [
   {
     id: 40,
     name: { en: "Kai", cn: "Kai（短期7️⃣天）" },
-    status: "available",
+    status: "unavailable",
     verified: true,
     location: "CBD",
     stats: {
