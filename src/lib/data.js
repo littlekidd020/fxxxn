@@ -46,6 +46,7 @@ export const girls = [
       cn: []
     },
     gallery: [
+      "/images/girls/xiaoyuner/IMG_8363.JPG",
       "/images/girls/xiaoyuner/IMG_8350.JPG",
       "/images/girls/xiaoyuner/IMG_8357.JPG",
       "/images/girls/xiaoyuner/IMG_8356.JPG",
