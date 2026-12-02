@@ -1,5 +1,62 @@
 export const girls = [
   {
+    id: 43,
+    name: { en: "Xiaoyuner", cn: "小允儿👩‍🎓" },
+    status: "available",
+    verified: true,
+    location: "CBD",
+    stats: {
+      age: 20,
+      height: "170cm",
+      weight: "45kg",
+      cup: "B+ (Natural)",
+      nationality: "Chinese"
+    },
+    image: "/images/girls/xiaoyuner/IMG_8350.JPG",
+    video: "/images/girls/xiaoyuner/video.mov",
+    description: {
+      en: "Brand new arrival 🪂! Introducing 20-year-old pure student newbie Xiaoyuner 👩‍🎓 making her Auckland CBD debut! Standing 170cm tall with slender long legs, 45kg ultra-slim figure, and natural authentic B+ curves. Exquisite sweet and delicate high-visual features, silky porcelain-fair skin, gentle and attentive personality with 100% service cooperation 💯🤩🤩✌️🌿🎉🎉😍 Limited short-term stay—don't miss out!",
+      cn: "最🆕人20岁小允儿👩‍🎓初次登场奥克兰CBD！身高170高挑大长腿，45kg纤细苗条完美比例，拥有纯天然B+美胸🤩 清纯甜美高颜值，五官精致立体，皮肤白皙细腻，性格温柔乖巧体贴，纯欲女神气质拉满，服务配合度💯🤩🤩✌️🌿🎉🎉😍 短期停留，闭眼冲切勿错过！"
+    },
+    price: "$600 / 1h · $1000 / 90min · $3500 / 包夜 · $5000 / 一天",
+    services: {
+      en: [
+        "Bareback BJ",
+        "Shower together",
+        "Deep French Kissing",
+        "69",
+        "Stockings",
+        "Breast Slide",
+        "Massage"
+      ],
+      cn: [
+        "无套口",
+        "陪浴",
+        "蛇吻",
+        "69",
+        "丝袜",
+        "胸推",
+        "按摩"
+      ]
+    },
+    extras: {
+      en: [
+        "2nd round +$50",
+        "Cum in mouth +$50"
+      ],
+      cn: [
+        "第二次 +$50",
+        "口爆 +$50"
+      ]
+    },
+    gallery: [
+      "/images/girls/xiaoyuner/IMG_8357.JPG",
+      "/images/girls/xiaoyuner/IMG_8356.JPG",
+      "/images/girls/xiaoyuner/IMG_8355.JPG",
+      "/images/girls/xiaoyuner/IMG_8353.JPG"
+    ]
+  },
+  {
     id: 42,
     name: { en: "Xiaobaichun", cn: "小白纯👩‍🎓" },
     status: "available",
