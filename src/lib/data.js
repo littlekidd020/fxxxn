@@ -15,39 +15,35 @@ export const girls = [
     image: "/images/girls/xiaoyuner/IMG_8350.JPG",
     video: "/images/girls/xiaoyuner/video.mov",
     description: {
-      en: "Brand new arrival 🪂! Introducing 20-year-old pure student newbie Xiaoyuner 👩‍🎓 making her Auckland CBD debut! Standing 170cm tall with slender long legs, 45kg ultra-slim figure, and natural authentic B+ curves. Exquisite sweet and delicate high-visual features, silky porcelain-fair skin, gentle and attentive personality with 100% service cooperation 💯🤩🤩✌️🌿🎉🎉😍 Limited short-term stay—don't miss out!",
-      cn: "最🆕人20岁小允儿👩‍🎓初次登场奥克兰CBD！身高170高挑大长腿，45kg纤细苗条完美比例，拥有纯天然B+美胸🤩 清纯甜美高颜值，五官精致立体，皮肤白皙细腻，性格温柔乖巧体贴，纯欲女神气质拉满，服务配合度💯🤩🤩✌️🌿🎉🎉😍 短期停留，闭眼冲切勿错过！"
+      en: "Brand new Australian fly-in arrival 🦘🪂! Xiaoyuner is a 20-year-old Sydney university student 👩‍🎓 doing a holiday part-time stay! Stunning high-visual beauty with captivating big eyes 👁️ and snow-white porcelain skin. Fluent, effortless English communication—perfect for local & international gentlemen! Devilishly hot hourglass curves, 100% natural zero-cosmetic-surgery body and features, gentle and attentive fairy-like charm 👍 with both top-tier looks and 100% service 💯 guaranteed to leave you coming back for more 😝🤩🤩🎉! Standing 170cm and 45kg, she loves travel, adventure, and fine food. Ultra-short stay 😱😱😱 — don't miss out!",
+      cn: "🆕人澳洲🦘空降🪂小允儿悉尼在读女大👩‍🎓假期兼职高颜值大眼👁️妹子 皮肤雪白粉嫩 🍌人别担心英语无障碍流利沟通 魔鬼身材前凸后翘 全身0️⃣科技纯天然 温柔贴心小仙女👍 有颜值有服务💯绝对让你流连忘返😝🤩🤩🎉 闭眼冲 闭眼冲 短期 超短期😱😱😱\n兴趣爱好：旅游、冒险、吃美食"
     },
-    price: "$600 / 1h · $1000 / 90min · $3500 / 包夜 · $5000 / 一天",
+    price: "$600 / 1h · $1000 / 90min · $500 / 30min · $3500 / 包夜 · $5000 / 一天",
     services: {
       en: [
-        "Bareback BJ",
         "Shower together",
+        "Bareback BJ",
+        "Uniform/Cosplay",
         "Deep French Kissing",
         "69",
         "Stockings",
-        "Breast Slide",
+        "High Heels",
         "Massage"
       ],
       cn: [
+        "共浴",
         "无套口",
-        "陪浴",
+        "制服",
         "蛇吻",
         "69",
         "丝袜",
-        "胸推",
+        "高跟鞋",
         "按摩"
       ]
     },
     extras: {
-      en: [
-        "2nd round +$50",
-        "Cum in mouth +$50"
-      ],
-      cn: [
-        "第二次 +$50",
-        "口爆 +$50"
-      ]
+      en: [],
+      cn: []
     },
     gallery: [
       "/images/girls/xiaoyuner/IMG_8357.JPG",
