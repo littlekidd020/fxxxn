@@ -12,7 +12,7 @@ export const girls = [
       cup: "B+ (Natural)",
       nationality: "Chinese"
     },
-    image: "/images/girls/xiaoyuner/IMG_8350.JPG",
+    image: "/images/girls/xiaoyuner/IMG_8353.JPG",
     video: "/images/girls/xiaoyuner/video.mov",
     description: {
       en: "Brand new Australian fly-in arrival 🦘🪂! Xiaoyuner is a 20-year-old Sydney university student 👩‍🎓 doing a holiday part-time stay! Stunning high-visual beauty with captivating big eyes 👁️ and snow-white porcelain skin. Fluent, effortless English communication—perfect for local & international gentlemen! Devilishly hot hourglass curves, 100% natural zero-cosmetic-surgery body and features, gentle and attentive fairy-like charm 👍 with both top-tier looks and 100% service 💯 guaranteed to leave you coming back for more 😝🤩🤩🎉! Standing 170cm and 45kg, she loves travel, adventure, and fine food. Ultra-short stay 😱😱😱 — don't miss out!",
@@ -46,10 +46,10 @@ export const girls = [
       cn: []
     },
     gallery: [
+      "/images/girls/xiaoyuner/IMG_8350.JPG",
       "/images/girls/xiaoyuner/IMG_8357.JPG",
       "/images/girls/xiaoyuner/IMG_8356.JPG",
-      "/images/girls/xiaoyuner/IMG_8355.JPG",
-      "/images/girls/xiaoyuner/IMG_8353.JPG"
+      "/images/girls/xiaoyuner/IMG_8355.JPG"
     ]
   },
   {
