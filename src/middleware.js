@@ -1,10 +1,21 @@
 import { NextResponse } from "next/server";
 import { MAINTENANCE_MODE } from "./lib/maintenance";
 
+const ALLOWED_MAINTENANCE_PATHS = new Set([
+  "/maintenance",
+  "/images/logo.svg",
+  "/images/logo-icon.svg",
+  "/images/logo.webp",
+]);
+
 export function middleware(request) {
   const { pathname } = request.nextUrl;
 
   if (MAINTENANCE_MODE) {
+    if (ALLOWED_MAINTENANCE_PATHS.has(pathname) && pathname.startsWith("/images/")) {
+      return NextResponse.next();
+    }
+
     if (pathname !== "/maintenance") {
       const maintenanceUrl = request.nextUrl.clone();
       maintenanceUrl.pathname = "/maintenance";

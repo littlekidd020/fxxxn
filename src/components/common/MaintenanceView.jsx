@@ -2,8 +2,9 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Globe, Clock, Wrench } from "lucide-react";
+import { Globe, Clock } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import BrandLogo from "@/components/common/BrandLogo";
 
 const MaintenanceView = () => {
   const { lang, toggleLang, t } = useLanguage();
@@ -39,9 +40,9 @@ const MaintenanceView = () => {
           {/* Subtle Top Accent Line */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-1 bg-gradient-to-r from-transparent via-emerald/50 to-transparent" />
 
-          {/* Icon */}
-          <div className="mx-auto mb-8 w-16 h-16 rounded-2xl bg-noir-soft border border-zen flex items-center justify-center shadow-inner">
-            <Wrench size={26} className="text-emerald" />
+          {/* Site Logo */}
+          <div className="mx-auto mb-8 w-44 h-20 md:w-56 md:h-24 flex items-center justify-center">
+            <BrandLogo className="w-full h-full" />
           </div>
 
           {/* Status Pill */}
