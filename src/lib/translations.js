@@ -129,6 +129,13 @@ export const translations = {
       buttonEn: "I'M OVER 18",
       buttonCn: "我年满18周岁",
       footer: "© 2026 佛系小仙女 COLLECTION. 版权所有。"
+    },
+    maintenance: {
+      badge: "系统维护中",
+      title: "网站正在维护升级",
+      subtitle: "为了给您提供更优质的体验，我们正在对系统进行例行维护与升级。维护期间暂停所有页面访问，敬请稍后再试。",
+      status: "预计稍后恢复开放",
+      footer: "感谢您的理解与耐心等待"
     }
   },
   en: {
@@ -259,6 +266,13 @@ export const translations = {
       buttonEn: "I'M OVER 18",
       buttonCn: "I AM 18+",
       footer: "© 2026 FXXXN COLLECTION. All rights reserved."
+    },
+    maintenance: {
+      badge: "Scheduled Maintenance",
+      title: "Under Maintenance",
+      subtitle: "We are currently performing scheduled maintenance and system upgrades. Access to the site is temporarily unavailable — please check back shortly.",
+      status: "Returning Soon",
+      footer: "Thank you for your patience and understanding"
     }
   }
 };

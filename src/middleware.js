@@ -1,19 +1,40 @@
-import { NextResponse } from 'next/server';
+import { NextResponse } from "next/server";
+import { MAINTENANCE_MODE } from "./lib/maintenance";
 
 export function middleware(request) {
+  const { pathname } = request.nextUrl;
+
+  if (MAINTENANCE_MODE) {
+    if (pathname !== "/maintenance") {
+      const maintenanceUrl = request.nextUrl.clone();
+      maintenanceUrl.pathname = "/maintenance";
+      maintenanceUrl.search = "";
+      const response = NextResponse.redirect(maintenanceUrl, 307);
+      response.headers.set("Cache-Control", "no-store, must-revalidate");
+      return response;
+    }
+
+    const response = NextResponse.next();
+    response.headers.set("Cache-Control", "no-store, must-revalidate");
+    return response;
+  }
+
+  if (pathname === "/maintenance") {
+    const homeUrl = request.nextUrl.clone();
+    homeUrl.pathname = "/";
+    homeUrl.search = "";
+    return NextResponse.redirect(homeUrl, 307);
+  }
+
   return NextResponse.next();
 }
 
-// See "Matching Paths" below to learn more
 export const config = {
   matcher: [
     /*
-     * Match all request paths except for the ones starting with:
-     * - api (API routes)
-     * - _next/static (static files)
-     * - _next/image (image optimization files)
-     * - favicon.ico (favicon file)
+     * Intercept all routes (including pages, APIs, and public media)
+     * except Next.js static bundles, image optimizer, and favicon.
      */
-    '/((?!api|_next/static|_next/image|favicon.ico).*)',
+    "/((?!_next/static|_next/image|favicon.ico).*)",
   ],
 };
