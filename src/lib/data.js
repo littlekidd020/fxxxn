@@ -15,8 +15,8 @@ export const girls = [
     image: "/images/girls/xiaoxun/IMG_8785.JPG",
     video: "/images/girls/xiaoxun/video.mp4",
     description: {
-      en: "Brand new fly-in arrival from China 🪂! Introducing 20-year-old pure university student Xiaoxun 👩‍🎓 doing a 1-week holiday part-time stay ⚠️! High-visual beauty with a devilishly hot slim 43kg figure, standing 166cm tall with verified 100% natural C-cup curves. Freshly debuted and still sweet and eager to be guided—limited 1-week availability only 🎉🎉🎉😱 Don't miss out!",
-      cn: "🆕人国内🪂兼职一周⚠️ 清纯在读学生👩‍🎓小熏假期兼职，高颜值魔鬼身材，166cm/43kg纤细比例，C杯保真已验！刚下💦服务有待调教，短期开课，短期开一周🎉🎉🎉😱 切勿错过！"
+      en: "Brand new fly-in arrival from China 🪂! Introducing 20-year-old pure university student Xiaoxun 👩‍🎓 making her Auckland CBD debut! Super-slender 43kg petite waist, delicate porcelain-fair skin, and verified 100% natural C+ curves. Sweet, fresh, high-visual college beauty with a gentle, attentive personality—freshly debuted, eager to be guided with 100% service cooperation 💯🤩🤩✌️🌿🎉🎉😍 Limited 1-week short stay—don't miss out!",
+      cn: "最🆕人20岁在校女大👩‍🎓小熏初次登场奥克兰CBD！身高165cm、体重43kg纤细小蛮腰，拥有纯天然C+美胸🥛🤩 清纯甜美高颜值，五官精致立体，皮肤白皙细腻，性格温柔乖巧体贴，青春纯欲气质拉满，服务有待调教配合度💯🤩🤩✌️🌿🎉🎉😍 短期停留，闭眼冲切勿错过！"
     },
     price: "$800 / 1h · $1500 / 2h · $3500 / 包夜 · $5000 / 一天",
     services: {
