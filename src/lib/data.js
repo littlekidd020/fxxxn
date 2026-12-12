@@ -1,5 +1,58 @@
 export const girls = [
   {
+    id: 44,
+    name: { en: "Oli", cn: "Oli" },
+    status: "available",
+    verified: true,
+    location: "CBD",
+    stats: {
+      age: 22,
+      height: "168cm",
+      weight: "46kg",
+      cup: "D (Natural)",
+      nationality: "Chinese"
+    },
+    image: "/images/girls/oli/IMG_8827.JPG",
+    video: "/images/girls/oli/video.mp4",
+    description: {
+      en: "Brand new arrival 🪂! Introducing stunning newbie Oli making her Auckland CBD debut! Blessed with a jaw-dropping devilish hourglass figure, slender waist, sculpted curves, and silky porcelain-fair skin. 100% real verified photos 📸 with irresistible sweet-yet-alluring charm and 100% service cooperation 💯🤩🤩✌️🌿🎉🎉😍 Ultra-short stay for just a few days — don't miss out!",
+      cn: "最🆕人Oli初次登场奥克兰CBD！极品魔鬼身材前凸后翘，细腰翘臀曲线绝美，肌肤白皙细腻，100%真实照📸！温柔体贴纯欲拉满，有颜值有身材有服务💯🤩🤩✌️🌿🎉🎉😍 短期仅停留几天，闭眼冲切勿错过！"
+    },
+    price: "$600 / 1h · $500 / 30min · $1000 / 90min · $3500 / 包夜 · $5000 / 一天",
+    services: {
+      en: [
+        "Shower together",
+        "Bareback BJ",
+        "Deep French Kissing",
+        "69",
+        "Stockings",
+        "Breast Slide",
+        "High Heels",
+        "Massage"
+      ],
+      cn: [
+        "共浴",
+        "无套口",
+        "蛇吻",
+        "69",
+        "丝袜",
+        "胸推",
+        "高跟鞋",
+        "按摩"
+      ]
+    },
+    extras: {
+      en: [],
+      cn: []
+    },
+    gallery: [
+      "/images/girls/oli/IMG_8821.JPG",
+      "/images/girls/oli/IMG_8820.JPG",
+      "/images/girls/oli/IMG_8822.JPG",
+      "/images/girls/oli/IMG_8823.JPG"
+    ]
+  },
+  {
     id: 43,
     name: { en: "Xiaoyuner", cn: "小允儿👩‍🎓" },
     status: "available",
