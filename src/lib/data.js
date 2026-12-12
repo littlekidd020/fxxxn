@@ -6,39 +6,39 @@ export const girls = [
     verified: true,
     location: "CBD",
     stats: {
-      age: 22,
-      height: "168cm",
-      weight: "46kg",
+      age: 25,
+      height: "167cm",
+      weight: "43kg",
       cup: "D (Natural)",
       nationality: "Chinese"
     },
     image: "/images/girls/oli/IMG_8827.JPG",
     video: "/images/girls/oli/video.mp4",
     description: {
-      en: "Brand new arrival 🪂! Introducing stunning newbie Oli making her Auckland CBD debut! Blessed with a jaw-dropping devilish hourglass figure, slender waist, sculpted curves, and silky porcelain-fair skin. 100% real verified photos 📸 with irresistible sweet-yet-alluring charm and 100% service cooperation 💯🤩🤩✌️🌿🎉🎉😍 Ultra-short stay for just a few days — don't miss out!",
-      cn: "最🆕人Oli初次登场奥克兰CBD！极品魔鬼身材前凸后翘，细腰翘臀曲线绝美，肌肤白皙细腻，100%真实照📸！温柔体贴纯欲拉满，有颜值有身材有服务💯🤩🤩✌️🌿🎉🎉😍 短期仅停留几天，闭眼冲切勿错过！"
+      en: "Natural D-cup 🥛 stunner Oli with gorgeous long wavy hair and an effortlessly refined, sophisticated mature goddess aura! True hourglass perfection with jaw-dropping curves, healthy sun-kissed wheat complexion, and top-tier elegance. Multi-talented in piano 🎹, pole dancing, and skiing 🎿 — a classy, tasteful beauty in real life who is brand new to the scene! Ultra-short 1-week stay only — don't miss out!",
+      cn: "D🥛 完美身材大波浪，气质型御姐风，真真前凸后翘极品身材！会钢琴🎹、会钢管舞、会滑雪🎿，生活中是个有品味的气质女神，迷人小麦肤色，良家刚下💦不久！短期开一周，不要错过哦！"
     },
-    price: "$600 / 1h · $500 / 30min · $1000 / 90min · $3500 / 包夜 · $5000 / 一天",
+    price: "$500 / 1h · $400 / 30min · $3200 / 包夜 · $4500 / 一天",
     services: {
       en: [
-        "Shower together",
         "Bareback BJ",
-        "Deep French Kissing",
+        "Shower together",
         "69",
+        "French Kissing",
         "Stockings",
-        "Breast Slide",
-        "High Heels",
-        "Massage"
+        "Deep Tongue Kissing",
+        "Sexy Lingerie",
+        "Includes 2nd round"
       ],
       cn: [
-        "共浴",
         "无套口",
-        "蛇吻",
+        "共浴",
         "69",
+        "法式Kiss",
         "丝袜",
-        "胸推",
-        "高跟鞋",
-        "按摩"
+        "蛇吻",
+        "情趣内衣",
+        "包第二次"
       ]
     },
     extras: {
