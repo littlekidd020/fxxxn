@@ -64,7 +64,7 @@ export const girls = [
       cup: "D (Natural)",
       nationality: "Chinese"
     },
-    image: "/images/girls/oli/IMG_8827.JPG",
+    image: "/images/girls/oli/IMG_8821.JPG",
     video: "/images/girls/oli/video.mp4",
     description: {
       en: "Natural D-cup 🥛 stunner Oli with gorgeous long wavy hair and an effortlessly refined, sophisticated mature goddess aura! True hourglass perfection with jaw-dropping curves, healthy sun-kissed wheat complexion, and top-tier elegance. Multi-talented in piano 🎹, pole dancing, and skiing 🎿 — a classy, tasteful beauty in real life who is brand new to the scene! Ultra-short 1-week stay only — don't miss out!",
@@ -98,7 +98,6 @@ export const girls = [
       cn: []
     },
     gallery: [
-      "/images/girls/oli/IMG_8821.JPG",
       "/images/girls/oli/IMG_8820.JPG",
       "/images/girls/oli/IMG_8822.JPG",
       "/images/girls/oli/IMG_8823.JPG"
