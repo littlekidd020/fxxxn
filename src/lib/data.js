@@ -276,6 +276,66 @@ export const girls = [
     ]
   },
   {
+    id: 36,
+    name: { en: "Faye", cn: "Faye（语橙）" },
+    status: "available",
+    verified: true,
+    location: "CBD",
+    stats: {
+      age: 20,
+      height: "171cm",
+      weight: "50kg",
+      cup: "D+ (Natural)",
+      nationality: "Thailand"
+    },
+    image: "/images/girls/faye/IMG_7007.JPG",
+    video: "/images/girls/faye/video.mov",
+    description: {
+      en: "Local ABC Thai student 👩‍🎓 born locally! Sexy sun-kissed wheat 🌾 complexion, sweet and pure charm, gentle and attentive with exceptional cooperation 💯. Professionally trained in traditional Thai massage with superb technique 👍. 171cm model figure with natural authentic D+ curves! (Note: Safe service with protection only).",
+      cn: "本地出生🐣ABC泰裔本地学生👩‍🎓！泰妹皮肤小麦🌾色，清纯系高颜值小女生，乖巧听话，配合度极高💯！专门学过泰式按摩，技师手法杠杠的👍！高挑171模特身材，保真纯天然D➕美胸！【注：安全服务，全程保护】"
+    },
+    price: "$340 / 1h · $260 / 30min · $160 / 1h (Half)",
+    services: {
+      en: [
+        "Thai Massage",
+        "Sensual Fingertip Slide",
+        "Body Glide",
+        "Kissing",
+        "BJ (With Protection)",
+        "69",
+        "Stockings",
+        "Includes 2nd round"
+      ],
+      cn: [
+        "泰式按摩",
+        "指划",
+        "全身漫游",
+        "Kiss",
+        "带套口",
+        "69",
+        "丝袜",
+        "第二次"
+      ]
+    },
+    extras: {
+      en: [
+        "Note: Safe service with protection only"
+      ],
+      cn: [
+        "安全服务：全程保护（禁无套）"
+      ]
+    },
+    gallery: [
+      "/images/girls/faye/IMG_7015.JPG",
+      "/images/girls/faye/IMG_7018.JPG",
+      "/images/girls/faye/IMG_7021.JPG",
+      "/images/girls/faye/IMG_7006.JPG",
+      "/images/girls/faye/IMG_7014.JPG",
+      "/images/girls/faye/IMG_6966.JPG",
+      "/images/girls/faye/IMG_6962.JPG"
+    ]
+  },
+  {
     id: 43,
     name: { en: "Xiaoyuner", cn: "小允儿👩‍🎓" },
     status: "available",
@@ -441,66 +501,6 @@ export const girls = [
       "/images/girls/kemengmeng/IMG_7595.JPG",
       "/images/girls/kemengmeng/IMG_7600.JPG",
       "/images/girls/kemengmeng/IMG_7608.JPG"
-    ]
-  },
-  {
-    id: 36,
-    name: { en: "Faye", cn: "Faye（语橙）" },
-    status: "available",
-    verified: true,
-    location: "CBD",
-    stats: {
-      age: 20,
-      height: "171cm",
-      weight: "50kg",
-      cup: "D+ (Natural)",
-      nationality: "Thailand"
-    },
-    image: "/images/girls/faye/IMG_7007.JPG",
-    video: "/images/girls/faye/video.mov",
-    description: {
-      en: "Local ABC Thai student 👩‍🎓 born locally! Sexy sun-kissed wheat 🌾 complexion, sweet and pure charm, gentle and attentive with exceptional cooperation 💯. Professionally trained in traditional Thai massage with superb technique 👍. 171cm model figure with natural authentic D+ curves! (Note: Safe service with protection only).",
-      cn: "本地出生🐣ABC泰裔本地学生👩‍🎓！泰妹皮肤小麦🌾色，清纯系高颜值小女生，乖巧听话，配合度极高💯！专门学过泰式按摩，技师手法杠杠的👍！高挑171模特身材，保真纯天然D➕美胸！【注：安全服务，全程保护】"
-    },
-    price: "$340 / 1h · $260 / 30min · $160 / 1h (Half)",
-    services: {
-      en: [
-        "Thai Massage",
-        "Sensual Fingertip Slide",
-        "Body Glide",
-        "Kissing",
-        "BJ (With Protection)",
-        "69",
-        "Stockings",
-        "Includes 2nd round"
-      ],
-      cn: [
-        "泰式按摩",
-        "指划",
-        "全身漫游",
-        "Kiss",
-        "带套口",
-        "69",
-        "丝袜",
-        "第二次"
-      ]
-    },
-    extras: {
-      en: [
-        "Note: Safe service with protection only"
-      ],
-      cn: [
-        "安全服务：全程保护（禁无套）"
-      ]
-    },
-    gallery: [
-      "/images/girls/faye/IMG_7015.JPG",
-      "/images/girls/faye/IMG_7018.JPG",
-      "/images/girls/faye/IMG_7021.JPG",
-      "/images/girls/faye/IMG_7006.JPG",
-      "/images/girls/faye/IMG_7014.JPG",
-      "/images/girls/faye/IMG_6966.JPG",
-      "/images/girls/faye/IMG_6962.JPG"
     ]
   },
   {
