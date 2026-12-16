@@ -12,7 +12,7 @@ export const girls = [
       cup: "C (Natural)",
       nationality: "Japanese"
     },
-    image: "/images/girls/usaki/IMG_8915.JPG",
+    image: "/images/girls/usaki/IMG_8935.JPG",
     video: "/images/girls/usaki/video.mov",
     description: {
       en: "Brand new Japanese arrival 🇯🇵! Introducing 24-year-old Usaki — standing 166cm tall with long legs 🦵, a well-proportioned 47kg figure, and 100% natural C-cup curves. Blessed with delicate snow-white skin, captivating big eyes, and a refined oval face. Lively, cheerful, always smiling, and speaks basic English for smooth communication. Warm, attentive, and top-notch service attitude — $360/1h includes Rimming, Oral Finish (CIM), and up to 2 rounds! A standout all-rounder in looks, figure, and service 👍🤩🤩",
@@ -48,8 +48,8 @@ export const girls = [
       ]
     },
     gallery: [
+      "/images/girls/usaki/IMG_8915.JPG",
       "/images/girls/usaki/IMG_8934.JPG",
-      "/images/girls/usaki/IMG_8935.JPG",
       "/images/girls/usaki/IMG_8917.JPG",
       "/images/girls/usaki/IMG_8913.JPG"
     ]
