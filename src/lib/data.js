@@ -1,49 +1,51 @@
 export const girls = [
   {
     id: 46,
-    name: { en: "Usaki", cn: "🇯🇵Usaki樱花🌸妹" },
+    name: { en: "Usaki", cn: "Usaki🇯🇵" },
     status: "available",
     verified: true,
     location: "CBD",
     stats: {
       age: 24,
       height: "166cm",
-      weight: "45kg",
+      weight: "47kg",
       cup: "C (Natural)",
       nationality: "Japanese"
     },
     image: "/images/girls/usaki/IMG_8915.JPG",
     video: "/images/girls/usaki/video.mov",
     description: {
-      en: "Brand new Japanese arrival 🇯🇵🌸! Introducing 24-year-old sakura beauty Usaki making her Auckland CBD debut! Standing 166cm tall with a slim 45kg figure, doll-like big eyes, silky porcelain-fair skin, and 100% natural C-cup curves. Verified with real NZ cafe photos 📸 and live video! Sweet, gentle Japanese charm with VIP $360/1h service including oral finish (CIM) and 2nd round! Don't miss out!",
-      cn: "最🆕🇯🇵Usaki樱花🌸妹初次登场奥克兰CBD！24岁甜美日系美眉，身高166cm、体重45kg纤细比例，拥有纯天然C杯真胸🐻🤩 灵动大眼睛甜美可人，皮肤白皙细腻，NZ咖啡厅实拍+视频验证📸 100%本人真照！$360/1h VIP 超值体验，包含口爆/第二次，温柔乖巧日系服务拉满，切勿错过！"
+      en: "Brand new Japanese arrival 🇯🇵! Introducing 24-year-old Usaki — standing 166cm tall with long legs 🦵, a well-proportioned 47kg figure, and 100% natural C-cup curves. Blessed with delicate snow-white skin, captivating big eyes, and a refined oval face. Lively, cheerful, always smiling, and speaks basic English for smooth communication. Warm, attentive, and top-notch service attitude — $360/1h includes Rimming, Oral Finish (CIM), and up to 2 rounds! A standout all-rounder in looks, figure, and service 👍🤩🤩",
+      cn: "🆕日本妹🇯🇵Usaki，皮肤细腻白皙，通体雪白，大眼睛瓜子脸，高个长腿🦵身材匀称，性格活泼爱笑，会一点英语能沟通。服务很好，态度好、体贴，$360包独🐉和👄报！属于长相、身材和服务都很不错的高水准类型，顶呱呱👍🤩🤩"
     },
-    price: "$360 / 1h (VIP · 含口爆/第2次)",
+    price: "$360 / 1h · $320 / 45min · $280 / 30min",
     services: {
       en: [
-        "Shower together",
-        "Bareback BJ",
-        "CIM (Oral Finish)",
+        "Deep French Kissing (DFK)",
+        "Bareback BJ (BBBJ)",
+        "2 rounds within 60min",
         "69",
-        "French Kissing",
-        "Massage",
-        "Stockings",
-        "Includes 2nd round"
+        "Shower together",
+        "CIM (Oral Finish)",
+        "Rimming"
       ],
       cn: [
-        "共浴",
-        "无套口",
-        "口爆",
+        "蛇吻 (DFK)",
+        "无套口 (BBBJ)",
+        "60分钟内2次",
         "69",
-        "法式Kiss",
-        "按摩",
-        "丝袜",
-        "包第二次"
+        "一起洗澡",
+        "口爆",
+        "毒龙"
       ]
     },
     extras: {
-      en: [],
-      cn: []
+      en: [
+        "Photo / Video (no face) +$200"
+      ],
+      cn: [
+        "拍照 / 视频（不露脸）+$200"
+      ]
     },
     gallery: [
       "/images/girls/usaki/IMG_8934.JPG",
