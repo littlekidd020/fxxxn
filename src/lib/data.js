@@ -1,5 +1,58 @@
 export const girls = [
   {
+    id: 46,
+    name: { en: "Usaki", cn: "🇯🇵Usaki樱花🌸妹" },
+    status: "available",
+    verified: true,
+    location: "CBD",
+    stats: {
+      age: 24,
+      height: "166cm",
+      weight: "45kg",
+      cup: "C (Natural)",
+      nationality: "Japanese"
+    },
+    image: "/images/girls/usaki/IMG_8915.JPG",
+    video: "/images/girls/usaki/video.mov",
+    description: {
+      en: "Brand new Japanese arrival 🇯🇵🌸! Introducing 24-year-old sakura beauty Usaki making her Auckland CBD debut! Standing 166cm tall with a slim 45kg figure, doll-like big eyes, silky porcelain-fair skin, and 100% natural C-cup curves. Verified with real NZ cafe photos 📸 and live video! Sweet, gentle Japanese charm with VIP $360/1h service including oral finish (CIM) and 2nd round! Don't miss out!",
+      cn: "最🆕🇯🇵Usaki樱花🌸妹初次登场奥克兰CBD！24岁甜美日系美眉，身高166cm、体重45kg纤细比例，拥有纯天然C杯真胸🐻🤩 灵动大眼睛甜美可人，皮肤白皙细腻，NZ咖啡厅实拍+视频验证📸 100%本人真照！$360/1h VIP 超值体验，包含口爆/第二次，温柔乖巧日系服务拉满，切勿错过！"
+    },
+    price: "$360 / 1h (VIP · 含口爆/第2次)",
+    services: {
+      en: [
+        "Shower together",
+        "Bareback BJ",
+        "CIM (Oral Finish)",
+        "69",
+        "French Kissing",
+        "Massage",
+        "Stockings",
+        "Includes 2nd round"
+      ],
+      cn: [
+        "共浴",
+        "无套口",
+        "口爆",
+        "69",
+        "法式Kiss",
+        "按摩",
+        "丝袜",
+        "包第二次"
+      ]
+    },
+    extras: {
+      en: [],
+      cn: []
+    },
+    gallery: [
+      "/images/girls/usaki/IMG_8934.JPG",
+      "/images/girls/usaki/IMG_8935.JPG",
+      "/images/girls/usaki/IMG_8917.JPG",
+      "/images/girls/usaki/IMG_8913.JPG"
+    ]
+  },
+  {
     id: 45,
     name: { en: "Xiaoxun", cn: "小熏👩‍🎓（短期一周）" },
     status: "available",
