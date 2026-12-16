@@ -402,7 +402,7 @@ export const girls = [
       cup: "B-C (Natural)",
       nationality: "Chinese"
     },
-    image: "/images/girls/xiaobaichun/IMG_8090.JPG",
+    image: "/images/girls/xiaobaichun/IMG_8115.JPG",
     video: "/images/girls/xiaobaichun/video.mp4",
     description: {
       en: "Brand new Australian fly-in arrival 🦘🪂! Xiaobaichun is a 20-year-old media university student in Sydney 👩‍🎓 and part-time fashion model blogger! Ultra-high visual beauty with silky porcelain-fair skin, 100% natural zero-cosmetic-surgery face and body, effortlessly stunning even bare-faced. Soft, gentle, and attentive voice 👍 with an unforgettable wild contrast in bed—your dream first love with both top-tier looks and 100% service 💯😝🤩🤩🎉! Standing 170cm tall and 46kg, she loves travel, adventure, fine food, and skiing ⛷️. Ultra-short stay 😱😱😱 — 1:1 true to photos!",
@@ -436,11 +436,11 @@ export const girls = [
       cn: []
     },
     gallery: [
+      "/images/girls/xiaobaichun/IMG_8090.JPG",
       "/images/girls/xiaobaichun/IMG_8089.JPG",
       "/images/girls/xiaobaichun/IMG_8114.JPG",
       "/images/girls/xiaobaichun/IMG_8091.JPG",
       "/images/girls/xiaobaichun/IMG_8116.JPG",
-      "/images/girls/xiaobaichun/IMG_8115.JPG",
       "/images/girls/xiaobaichun/IMG_8105.JPG",
       "/images/girls/xiaobaichun/IMG_8150.JPG"
     ]
