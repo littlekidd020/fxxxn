@@ -448,7 +448,7 @@ export const girls = [
   {
     id: 39,
     name: { en: "Kemengmeng", cn: "可萌萌" },
-    status: "available",
+    status: "unavailable",
     verified: true,
     location: "CBD",
     stats: {
@@ -658,7 +658,7 @@ export const girls = [
   {
     id: 35,
     name: { en: "Daeun", cn: "多恩（다은 Daeun）" },
-    status: "available",
+    status: "unavailable",
     verified: true,
     location: "CBD",
     stats: {
@@ -1017,7 +1017,7 @@ export const girls = [
   {
     id: 26,
     name: { en: "Ren", cn: "Ren（心结苒）" },
-    status: "available",
+    status: "unavailable",
     verified: false,
     location: "CBD",
     stats: {
