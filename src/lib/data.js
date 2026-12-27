@@ -220,7 +220,7 @@ export const girls = [
   {
     id: 19,
     name: { en: "Jianyi", cn: "简一" },
-    status: "available",
+    status: "unavailable",
     verified: true,
     location: "CBD",
     stats: {
