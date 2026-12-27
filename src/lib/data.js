@@ -1,5 +1,54 @@
 export const girls = [
   {
+    id: 47,
+    name: { en: "Tutu", cn: "台湾兔兔🐰" },
+    status: "available",
+    verified: true,
+    location: "CBD",
+    stats: {
+      age: 25,
+      height: "172cm",
+      weight: "46kg",
+      cup: "B",
+      nationality: "Taiwanese"
+    },
+    image: "/images/girls/tutu/IMG_9370.JPG",
+    video: "/images/girls/tutu/video.mov",
+    description: {
+      en: "Brand new Taiwanese arrival 🇹🇼🐰! Introducing 25-year-old tall, slender beauty Tutu making her Auckland CBD debut! Standing an impressive 172cm with a model-like 46kg figure, long graceful legs, fair delicate skin, and a sweet, captivating look. Bringing authentic Taiwanese warmth and gentle, charming company with verified real photos and video 📸. Great value at $360/1h in CBD — don't miss out!",
+      cn: "🆕台湾妹子兔兔🐰初次登场奥克兰CBD！25岁高挑纤细女神，身高172cm、体重46kg大长腿超模比例，B杯匀称好身材，五官精致甜美，皮肤白皙细腻。温柔迷人台湾腔，实拍照片+视频验证📸，$360/1h CBD超高性价比，切勿错过！"
+    },
+    price: "$360 / 1h",
+    services: {
+      en: [
+        "Shower together",
+        "Bareback BJ",
+        "69",
+        "French Kissing",
+        "Massage",
+        "Stockings"
+      ],
+      cn: [
+        "共浴",
+        "无套口",
+        "69",
+        "法式Kiss",
+        "按摩",
+        "丝袜"
+      ]
+    },
+    extras: {
+      en: [],
+      cn: []
+    },
+    gallery: [
+      "/images/girls/tutu/IMG_9369.JPG",
+      "/images/girls/tutu/IMG_9368.JPG",
+      "/images/girls/tutu/IMG_9372.JPG",
+      "/images/girls/tutu/IMG_9371.JPG"
+    ]
+  },
+  {
     id: 46,
     name: { en: "Usaki", cn: "Usaki🇯🇵" },
     status: "available",
