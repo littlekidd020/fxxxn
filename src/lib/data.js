@@ -15,10 +15,10 @@ export const girls = [
     image: "/images/girls/tutu/IMG_9370.JPG",
     video: "/images/girls/tutu/video.mov",
     description: {
-      en: "Brand new Taiwanese arrival 🇹🇼🐰! Introducing 25-year-old tall, slender beauty Tutu making her Auckland CBD debut! Standing an impressive 172cm with an ultra-slim 44kg model figure, long graceful legs, fair delicate skin, and 100% natural B+ curves. Sweet, captivating, and attentive with a full lineup of sensual services including Shower Together, Water BJ, Deep French Kissing, Breast Slide, 69, Bareback BJ, and Black Stockings. Verified real photos and video 📸 — amazing value at $360/1h in CBD!",
-      cn: "🆕台湾妹子兔兔🐰初次登场奥克兰CBD！25岁高挑纤细女神，身高172cm、体重44kg大长腿超模比例，纯天然B+美胸，五官精致甜美，皮肤白皙细腻。温柔迷人台湾腔，服务丰富贴心：陪浴、水中箫、蛇吻、胸推、69、无套口、黑丝一应俱全！实拍照片+视频验证📸，$360/1h CBD超高性价比，切勿错过！"
+      en: "Brand new Taiwanese arrival 🇹🇼🐰! Introducing 25-year-old tall, slender beauty Tutu making her Auckland CBD debut! Standing an impressive 172cm with an ultra-slim 44kg model figure, long graceful legs, fair delicate skin, and 100% natural B+ curves. Sweet, captivating, and attentive with a full lineup of sensual services including Shower Together, Water BJ, Deep French Kissing, Breast Slide, 69, Bareback BJ, and Black Stockings. Verified real photos and video 📸 — amazing value at $350/1h in CBD!",
+      cn: "🆕台湾妹子兔兔🐰初次登场奥克兰CBD！25岁高挑纤细女神，身高172cm、体重44kg大长腿超模比例，纯天然B+美胸，五官精致甜美，皮肤白皙细腻。温柔迷人台湾腔，服务丰富贴心：陪浴、水中箫、蛇吻、胸推、69、无套口、黑丝一应俱全！实拍照片+视频验证📸，$350/1h CBD超高性价比，切勿错过！"
     },
-    price: "$360 / 1h · $2200-$2500 / 包夜 · $3500 / 一天",
+    price: "$350 / 1h · $2200-$2500 / 包夜 · $3500 / 一天",
     services: {
       en: [
         "Shower together",
@@ -44,11 +44,11 @@ export const girls = [
     extras: {
       en: [
         "CIM (in mouth) +$50",
-        "2nd round +$100"
+        "2nd round +$50"
       ],
       cn: [
         "口爆 +$50",
-        "第二次 +$100"
+        "第二次 +$50"
       ]
     },
     gallery: [
