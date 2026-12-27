@@ -1,7 +1,7 @@
 export const girls = [
   {
     id: 47,
-    name: { en: "Tutu", cn: "台湾兔兔🐰" },
+    name: { en: "Tutu", cn: "兔兔" },
     status: "available",
     verified: true,
     location: "CBD",
